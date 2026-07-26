@@ -1,7 +1,5 @@
 # Google Cloud Security Assessment & Hardening Lab
 
-# 🔐 Google Cloud Security Assessment & Hardening Lab
-
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Cloud Security](https://img.shields.io/badge/Cloud_Security-0F9D58?style=for-the-badge)
 ![IAM](https://img.shields.io/badge/IAM-Least_Privilege-blue?style=for-the-badge)
